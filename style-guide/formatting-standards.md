@@ -132,7 +132,7 @@ Reserve **Warning** for genuinely dangerous actions. If everything has a Warning
 ## Links
 
 - Write descriptive link text — never "click here" or "read more"
-- The link text should describe the destination, not the action: "see [Error Handling](../error-handling.md)" not "click here to read about errors"
+- The link text should describe the destination, not the action: `see [Error Handling](../error-handling.md)` not "click here to read about errors"
 - Use relative links for internal documentation
 - External links should open in the same tab by default; do not force new tabs in Markdown unless your CMS does it automatically for external links
 

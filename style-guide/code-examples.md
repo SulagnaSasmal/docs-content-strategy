@@ -103,7 +103,7 @@ Stale code examples are one of the most common complaints in developer docs. Tre
 
 For reference documentation, link to the full example rather than embedding it:
 
-> For a complete end-to-end example, see [examples/node/order-fulfillment.js](../examples/node/).
+> For a complete end-to-end example, see `examples/node/order-fulfillment.js`.
 
 ---
 

@@ -36,7 +36,7 @@ Use this section ONLY when the user must do something before or after upgrading 
 
 [1–3 sentences: what this feature is, what problem it solves, and how to use it (or where to find the documentation). Do not paste the feature spec — synthesize.]
 
-See [Feature documentation link](link).
+See [Feature name documentation](https://example.com/docs/feature-name).
 
 ### [Feature name]
 
