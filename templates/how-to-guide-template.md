@@ -1,5 +1,7 @@
 # Template: How-to Guide
 
+[← Back to Sulagna’s portfolio](https://sulagnasasmal.com/portfolio.html)
+
 Copy this template when creating a new task-based guide. Replace all placeholder text in `[brackets]`. Remove sections that don't apply.
 
 ---

@@ -1,5 +1,7 @@
 # Voice and Tone
 
+[← Back to Sulagna’s portfolio](https://sulagnasasmal.com/portfolio.html)
+
 This guide defines the editorial voice for all product documentation. Voice is who we are as communicators — it's consistent. Tone is how we adjust to context — it varies.
 
 ---

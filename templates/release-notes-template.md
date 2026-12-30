@@ -1,5 +1,7 @@
 # Template: Release Notes
 
+[← Back to Sulagna’s portfolio](https://sulagnasasmal.com/portfolio.html)
+
 Copy this template for each release. Use one file per release (or one H2 per release in a running changelog, depending on your toolchain). Replace all placeholder text in `[brackets]`.
 
 ---

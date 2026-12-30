@@ -1,5 +1,7 @@
 # Formatting Standards
 
+[← Back to Sulagna’s portfolio](https://sulagnasasmal.com/portfolio.html)
+
 Consistent formatting reduces the cognitive load of reading technical content. These standards apply across all documentation types.
 
 ---

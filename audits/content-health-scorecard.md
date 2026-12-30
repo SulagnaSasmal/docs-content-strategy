@@ -1,5 +1,7 @@
 # Content Health Scorecard
 
+[← Back to Sulagna’s portfolio](https://sulagnasasmal.com/portfolio.html)
+
 This scorecard gives a documentation set a single composite score based on five dimensions. Use it to communicate documentation health to product managers, engineering leads, and stakeholders who need a summary view — not the full audit detail.
 
 Run alongside the [Doc Audit Checklist](doc-audit-checklist.md), which gives the actionable item-level view.

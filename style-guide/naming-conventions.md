@@ -1,5 +1,7 @@
 # Naming Conventions
 
+[← Back to Sulagna’s portfolio](https://sulagnasasmal.com/portfolio.html)
+
 Consistent naming reduces ambiguity and helps users build accurate mental models of the product. These conventions apply to UI text, documentation headings, API field references, and code identifiers in examples.
 
 ---
